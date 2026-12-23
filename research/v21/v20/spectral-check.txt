@@ -1,0 +1,5 @@
+full negative 106 positive 95 next abs 1.933782277e-05
+orthogonality and residual upper bounds 8.257158276428975e-13 6.2464144677322e-14
+restricted negative 89 positive 32 next abs 0.0001778598814
+orthogonality and residual upper bounds 4.985979641684366e-13 4.49147836336328e-14
+INTEGER CHECKS PASSED

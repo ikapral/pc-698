@@ -1,0 +1,9 @@
+independent quadrature max error 0.008 3.495870259939693e-12
+independent quadrature max error 0.015977656562372416 2.6290081223123707e-12
+independent quadrature max error 0.024 1.0231815394945443e-12
+factor 0.02 10.437295206846567
+factor 0.01 10.293828054861043
+factor 0.005 13.259719408469664
+factor 0.0025 12.908713150287378
+exponents: phase drift powers 2 2.0
+checks passed

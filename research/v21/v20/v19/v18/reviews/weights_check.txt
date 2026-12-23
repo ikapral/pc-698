@@ -1,0 +1,5 @@
+det 1 2 210
+det 2 1 21
+det 3 0 210
+Pc -133835/57344 - 5655*sqrt(105)/57344 Pa -133835/28672 - 5655*sqrt(105)/28672
+max relative derivative discrepancy 1.701827034850112e-08

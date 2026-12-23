@@ -1,0 +1,9 @@
+central [2.13292913 2.74212975 5.02829306] detuning 0.0 relative endpoint norm [0.01537388 0.24709163 0.01295849]
+171 0 256 q10 med q90 abs delta [0. 0. 0.] matches <1e-3,1e-5 256 256 med overlaps [1. 1. 1.] rank_gate 0 min abs 0.0
+171 0.1 256 q10 med q90 abs delta [0.00017853 0.00032547 0.00086355] matches <1e-3,1e-5 237 0 med overlaps [1.      0.99881 0.99999] rank_gate 0 min abs 1.948169897358909e-05
+171 0.5 256 q10 med q90 abs delta [0.00445616 0.00848016 0.01947774] matches <1e-3,1e-5 2 0 med overlaps [0.99996 0.94572 0.9998 ] rank_gate 0 min abs 0.0002324631124244192
+171 1 256 q10 med q90 abs delta [0.01680629 0.03537695 0.05686171] matches <1e-3,1e-5 1 0 med overlaps [0.99869 0.64295 0.99846] rank_gate 0 min abs 0.0008568113320768234
+399 0 128 q10 med q90 abs delta [0. 0. 0.] matches <1e-3,1e-5 128 128 med overlaps [1. 1. 1.] rank_gate 3 min abs 0.0
+399 0.1 128 q10 med q90 abs delta [0.00016142 0.00035753 0.0010323 ] matches <1e-3,1e-5 113 1 med overlaps [1.      0.99835 0.99999] rank_gate 3 min abs 5.713758679082304e-06
+399 0.5 128 q10 med q90 abs delta [0.00412361 0.00936304 0.0196921 ] matches <1e-3,1e-5 3 0 med overlaps [0.99996 0.92912 0.99968] rank_gate 8 min abs 0.0003278262890118455
+399 1 128 q10 med q90 abs delta [0.01043068 0.03633642 0.05965404] matches <1e-3,1e-5 0 0 med overlaps [0.99827 0.60253 0.99797] rank_gate 18 min abs 0.0017991492370064144

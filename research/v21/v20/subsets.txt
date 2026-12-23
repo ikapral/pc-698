@@ -1,0 +1,6 @@
+triples in order [(1, 18, 127), (3, 18, 120), (9, 19, 105), (11, 20, 106), (7, 19, 117), (9, 19, 106), (1, 18, 126), (3, 19, 132), (3, 19, 133), (7, 19, 118)]
+support size 17
+cut 2e-06 subsets meeting interval 0 masks []
+negative counts first 5,6,10 5 5 7
+cut 2.2e-06 subsets meeting interval 1 masks [220]
+ALL SUBSET TESTS PASSED
